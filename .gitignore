@@ -1,0 +1,22 @@
+# ROMs are copyrighted — supply your own (see roms/README.md)
+roms/*.z80
+roms/*.sna
+roms/*.tap
+roms/*.tzx
+roms/*.rzx
+roms/*.zip
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+uv.lock
+
+# scratch / outputs
+_test_*
+*.tmp
+out/
+
+# tensorboard event files
+events.out.tfevents.*
+*.tfevents.*
